@@ -1,0 +1,1 @@
+* [Registro](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#Registro)
