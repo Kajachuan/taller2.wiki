@@ -34,5 +34,22 @@ Se le enviará al usuario un token de recuperación de contraseña a la direcci�
 En caso de que al usuario no le aparezca la pantalla anteriormente mencionada, en la pantalla principal de la aplicación deberá pulsar en **¿Olvidaste tu contraseña?** y después pulsar el botón **TENGO UN TOKEN**. En esta pantalla además de ingresar el token y la nueva contraseña deberá ingresar su nombre de usuario nuevamente y pulsar el botón **CAMBIAR CONTRASEÑA**.  
 ![Token](https://user-images.githubusercontent.com/20827737/60741048-73236900-9f3e-11e9-8d39-afa686ff45fd.png)
 
+## Perfil de usuario
+### Mi perfil de usuario
+### Buscar perfiles
+
 ## Organizaciones
+### Crear organización
+Una vez que el usuario inicia sesión, si no posee y no pertenece a ninguna organización, le aparecerá la pantalla principal de **Organizaciones**. Para crear una organización el usuario debe pulsar el botón **CREAR UNA ORGANIZACIÓN**.  
+![Pantalla inicio organizaciones]()
+
+Una vez en la pantalla de creación, el usuario debe ingresar el nombre de la organización y pulsar el botón **CREAR ORGANIZACIÓN** para crear la nueva organización.  
+![Pantalla creación]()
+
+Una vez creada la organización, se creará el canal **general** y se mostrará en pantalla.
+![Pantalla chat general]()
+
+En caso de que el usuario ya pertenezca o ya haya creado una organización, una vez que inicie sesión, en la pantalla le aparecerá el canal **general** de la organización. Para ingresar al menú de **Organizaciones**, el usuario debe pulsar el botón ![boton organizaciones]() y le aparecerá la pantalla de **Organizaciones**, con la diferencia de que además le saldrá la opción de invitar a otros usuarios a las organizaciones existentes. Para crear una nueva organización debe pulsar el botón **CREAR UNA ORGANIZACIÓN** y seguir los mismos pasos mencionados anteriormente.
+![Pantalla organizaciones]()
+
 ## Canales
