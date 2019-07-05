@@ -35,7 +35,7 @@ En caso de que al usuario no le aparezca la pantalla anteriormente mencionada, e
 ![Token](https://user-images.githubusercontent.com/20827737/60741048-73236900-9f3e-11e9-8d39-afa686ff45fd.png)
 
 ## Perfil de usuario
-### Mi perfil de usuario
+### Mi perfil
 ### Buscar perfiles
 
 ## Organizaciones
@@ -52,4 +52,18 @@ Una vez creada la organización, se creará el canal **general** y se mostrará 
 En caso de que el usuario ya pertenezca o ya haya creado una organización, una vez que inicie sesión, en la pantalla le aparecerá el canal **general** de la organización. Para ingresar al menú de **Organizaciones**, el usuario debe pulsar el botón ![boton organizaciones](https://user-images.githubusercontent.com/20827737/60742512-08752c00-9f44-11e9-8fb3-d82291494dfc.png) y le aparecerá la pantalla de **Organizaciones**, con la diferencia de que además le saldrá la opción de invitar a otros usuarios a las organizaciones existentes. Para crear una nueva organización debe pulsar el botón **CREAR UNA ORGANIZACIÓN** y seguir los mismos pasos mencionados anteriormente.  
 ![Pantalla organizaciones](https://user-images.githubusercontent.com/20827737/60742508-07dc9580-9f44-11e9-8f24-806a9fe5e72f.png)
 
+### Cambiar organización
+### Invitar usuario
+### Unirse a una organización
+### Mapa de usuarios
+
 ## Canales
+### Crear canal
+### Editar canal
+### Agregar usuario
+### Cambiar canal
+### Crear Bot
+### Eliminar Bot
+
+## Conversaciones
+## Cerrar sesión
