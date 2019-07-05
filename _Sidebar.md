@@ -18,6 +18,7 @@
     * [Crear canal](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#crear-canal)
     * [Editar canal](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#editar-canal)
     * [Agregar usuario al canal](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#agregar-usuario-al-canal)
+    * [Cambiar canal](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#cambiar-canal)
     * [Bots](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#bots)
       * [Crear Bot](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#crear-bot)
       * [Eliminar Bot](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#eliminar-bot)
