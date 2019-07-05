@@ -5,5 +5,5 @@
     * [Inicio de sesión con usuario y contraseña](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#inicio-de-sesión-con-usuario-y-contraseña)
     * [Inicio de sesión con Facebook](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#inicio-de-sesión-con-facebook)
   * [Recuperación de contraseña](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#recuperación-de-contraseña)
-  * [Organizaciones](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#organizaciones
+  * [Organizaciones](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#organizaciones)
   * [Canales](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#canales)
