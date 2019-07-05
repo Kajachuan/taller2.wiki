@@ -41,15 +41,15 @@ En caso de que al usuario no le aparezca la pantalla anteriormente mencionada, e
 ## Organizaciones
 ### Crear organización
 Una vez que el usuario inicia sesión, si no posee y no pertenece a ninguna organización, le aparecerá la pantalla principal de **Organizaciones**. Para crear una organización el usuario debe pulsar el botón **CREAR UNA ORGANIZACIÓN**.  
-![Pantalla inicio organizaciones]()
+![Pantalla inicio organizaciones](https://user-images.githubusercontent.com/20827737/60742509-07dc9580-9f44-11e9-89cb-7c773df40c3a.png)
 
 Una vez en la pantalla de creación, el usuario debe ingresar el nombre de la organización y pulsar el botón **CREAR ORGANIZACIÓN** para crear la nueva organización.  
-![Pantalla creación]()
+![Pantalla creación](https://user-images.githubusercontent.com/20827737/60742510-08752c00-9f44-11e9-986f-d63c1af88ab8.png)
 
-Una vez creada la organización, se creará el canal **general** y se mostrará en pantalla.
-![Pantalla chat general]()
+Una vez creada la organización, se creará el canal **general** y se mostrará en pantalla.  
+![Pantalla chat general](https://user-images.githubusercontent.com/20827737/60742511-08752c00-9f44-11e9-86e7-a0b710a7a776.png)
 
-En caso de que el usuario ya pertenezca o ya haya creado una organización, una vez que inicie sesión, en la pantalla le aparecerá el canal **general** de la organización. Para ingresar al menú de **Organizaciones**, el usuario debe pulsar el botón ![boton organizaciones]() y le aparecerá la pantalla de **Organizaciones**, con la diferencia de que además le saldrá la opción de invitar a otros usuarios a las organizaciones existentes. Para crear una nueva organización debe pulsar el botón **CREAR UNA ORGANIZACIÓN** y seguir los mismos pasos mencionados anteriormente.
-![Pantalla organizaciones]()
+En caso de que el usuario ya pertenezca o ya haya creado una organización, una vez que inicie sesión, en la pantalla le aparecerá el canal **general** de la organización. Para ingresar al menú de **Organizaciones**, el usuario debe pulsar el botón ![boton organizaciones](https://user-images.githubusercontent.com/20827737/60742512-08752c00-9f44-11e9-8fb3-d82291494dfc.png) y le aparecerá la pantalla de **Organizaciones**, con la diferencia de que además le saldrá la opción de invitar a otros usuarios a las organizaciones existentes. Para crear una nueva organización debe pulsar el botón **CREAR UNA ORGANIZACIÓN** y seguir los mismos pasos mencionados anteriormente.  
+![Pantalla organizaciones](https://user-images.githubusercontent.com/20827737/60742508-07dc9580-9f44-11e9-8f24-806a9fe5e72f.png)
 
 ## Canales
