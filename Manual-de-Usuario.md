@@ -4,16 +4,12 @@ En la pantalla principal de la aplicación, pulsar en **Aún no tienes una cuent
 ![Pantalla principal](https://user-images.githubusercontent.com/20827737/60471180-ffc9e080-9c39-11e9-9370-8cc55dbf471e.png)
 
 En la pantalla de registro se debe completar los datos solicitados y pulsar el botón **REGISTRARSE** para terminar con el registro.  
-![Pantalla de registro](https://user-images.githubusercontent.com/20827737/60471147-cee9ab80-9c39-11e9-8ecb-902971a11904.png)  
-
-Cuando el registro se realiza correctamente aparecerá el mensaje **Registro exitoso**.
+![Pantalla de registro](https://user-images.githubusercontent.com/20827737/60471147-cee9ab80-9c39-11e9-8ecb-902971a11904.png)
 
 ## Inicio de sesión
 ### Inicio de sesión con usuario y contraseña
 En la pantalla principal de la aplicación, completar los campos **Nombre de usuario** y **Password** y luego pulsar el botón **INICIAR SESIÓN** para realizar el inicio de sesión en la aplicación.  
 ![Pantalla principal](https://user-images.githubusercontent.com/20827737/60471180-ffc9e080-9c39-11e9-9370-8cc55dbf471e.png)
-
-En caso de que alguno de los campos sea incorrecto aparecerá un mensaje de error. Si ambos campos están correctos, se realizará el inicio de sesión.
 
 ### Inicio de sesión con Facebook
 La aplicación permite el inicio de sesión con Facebook, para lo que se debe pulsar el botón **INICIAR SESIÓN CON FACEBOOK**. A continuación aparecerá la pantalla de inicio de sesión de Facebook en la que se deberá completar los campos **Número de celular o correo electrónico** y **Contraseña de Facebook**.  
@@ -26,5 +22,17 @@ Si el usuario ya había iniciado sesión anteriormente con Facebook, simplemente
 ![Continuar login con Facebook](https://user-images.githubusercontent.com/20827737/60472632-00fe0c00-9c40-11e9-89e8-b9ea7703035c.png)
 
 ## Recuperación de contraseña
+En la pantalla principal de la aplicación, pulsar en **¿Olvidaste tu contraseña?**.  
+![Pantalla principal](https://user-images.githubusercontent.com/20827737/60471180-ffc9e080-9c39-11e9-9370-8cc55dbf471e.png)
+
+En la pantalla de recuperación de contraseña, si el usuario no posee un token de recuperación de contraseña, deberá escribir su nombre y pulsar el botón **RESTAURAR CONTRASEÑA**.  
+![Recuperación de contraseña](https://user-images.githubusercontent.com/20827737/60741049-73236900-9f3e-11e9-9a54-27b2cfd66c64.png)
+
+Se le enviará al usuario un token de recuperación de contraseña a la dirección de email con la que se registró (el token tiene una validez de 30 minutos). Una vez que el usuario tenga el token, deberá ingresarlo en la pantalla que aparece después de haber pulsado el botón **RESTAURAR CONTRASEÑA** junto con la nueva contraseña y pulsar el botón **CAMBIAR CONTRASEÑA** para que el cambio se produzca.  
+![Token sin usuario](https://user-images.githubusercontent.com/20827737/60741047-73236900-9f3e-11e9-9cf9-eb85a1312495.png)
+
+En caso de que al usuario no le aparezca la pantalla anteriormente mencionada, en la pantalla principal de la aplicación deberá pulsar en **¿Olvidaste tu contraseña?** y después pulsar el botón **TENGO UN TOKEN**. En esta pantalla además de ingresar el token y la nueva contraseña deberá ingresar su nombre de usuario nuevamente y pulsar el botón **CAMBIAR CONTRASEÑA**.  
+![Token](https://user-images.githubusercontent.com/20827737/60741048-73236900-9f3e-11e9-8d39-afa686ff45fd.png)
+
 ## Organizaciones
 ## Canales
