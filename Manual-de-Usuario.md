@@ -24,3 +24,7 @@ Si es la primera vez que se realiza el inicio de sesión con Facebook, la aplica
 
 Si el usuario ya había iniciado sesión anteriormente con Facebook, simplemente se deberá pulsar en el botón **Continuar** para finalizar el inicio de sesión.  
 ![Continuar login con Facebook](https://user-images.githubusercontent.com/20827737/60472632-00fe0c00-9c40-11e9-89e8-b9ea7703035c.png)
+
+## Recuperación de contraseña
+## Organizaciones
+## Canales
