@@ -22,3 +22,4 @@
     * [Crear Bot](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#crear-bot)
     * [Eliminar Bot](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#eliminar-bot)
   * [Conversaciones](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#conversaciones)
+  * [Cerrar sesión](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario#cerrar-sesión)
