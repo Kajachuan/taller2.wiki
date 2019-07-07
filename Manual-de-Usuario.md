@@ -46,6 +46,14 @@ Para editar el nombre y el apellido, el usuario debe pulsarlos y escribir su cor
 ![Perfil editado](https://user-images.githubusercontent.com/20827737/60771459-f1a71480-a0be-11e9-9bbd-3e4bcc18f5b7.png)
 
 ### Buscar perfiles
+Para buscar el perfil de otro usuario, se debe mostrar el menú como se explicó en el punto anterior y pulsar la opción **Buscar un perfil**.  
+![Menú](https://user-images.githubusercontent.com/20827737/60771461-f23fab00-a0be-11e9-9bc7-3d3ad38400d7.png)
+
+En la pantalla de búsqueda de perfil se debe escribir el nombre de usuario del que se quiere buscar el perfil.  
+![Buscar perfil](https://user-images.githubusercontent.com/20827737/60771749-69c30980-a0c2-11e9-9bbd-1a6f0c2eb6e1.png)
+
+Si el usuario existe, en el perfil se mostrará la foto de perfil, nombre, apellido, email, organizaciones a la que pertenece y canales a los que pertenece dentro de cada organización, cantidad de mensajes enviados y el rol que tiene en cada organización.  
+![Perfil encontrado](https://user-images.githubusercontent.com/20827737/60771748-69c30980-a0c2-11e9-851e-2136c59cbeec.png)
 
 ## Organizaciones
 ### Crear organización
