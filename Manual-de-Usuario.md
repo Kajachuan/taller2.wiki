@@ -84,3 +84,5 @@ En caso de que el usuario ya pertenezca o ya haya creado una organización, una 
 
 ## Conversaciones
 ## Cerrar sesión
+Con la sesión iniciada, se debe ingresar al menú de opciones y pulsar en la opción **Cerrar sesión**.  
+![Menú](https://user-images.githubusercontent.com/20827737/60771461-f23fab00-a0be-11e9-9bc7-3d3ad38400d7.png)
