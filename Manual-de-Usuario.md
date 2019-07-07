@@ -36,6 +36,15 @@ En caso de que al usuario no le aparezca la pantalla anteriormente mencionada, e
 
 ## Perfil de usuario
 ### Mi perfil
+Una vez que el usuario inicia sesión, para ver su perfil debe pulsar el botón ![Botón menú](https://user-images.githubusercontent.com/20827737/60771485-4ba7da00-a0bf-11e9-9500-335129109892.png) ubicado en la parte superior derecha y pulsar la opción **Mi perfil**.  
+![Menú](https://user-images.githubusercontent.com/20827737/60771461-f23fab00-a0be-11e9-9bc7-3d3ad38400d7.png)
+
+Si es la primera vez que ingresa a su perfil, el usuario observará que no tiene foto de perfil, nombre ni apellido.  
+![Perfil sin editar](https://user-images.githubusercontent.com/20827737/60771463-f23fab00-a0be-11e9-8893-dfbc19515fb8.png)
+
+Para editar el nombre y el apellido, el usuario debe pulsarlos y escribir su correspondiente nombre y apellido. En el caso de la foto de perfil, debe pulsar en la foto para subir otra y cambiarla. Para que los cambios se guarden, el usuario debe pulsar el botón ![Botón guardar](https://user-images.githubusercontent.com/20827737/60771458-f1a71480-a0be-11e9-9d36-a7c466ecca5e.png) ubicado en la parte superior derecha.  
+![Perfil editado](https://user-images.githubusercontent.com/20827737/60771459-f1a71480-a0be-11e9-9bbd-3e4bcc18f5b7.png)
+
 ### Buscar perfiles
 
 ## Organizaciones
@@ -49,7 +58,7 @@ Una vez en la pantalla de creación, el usuario debe ingresar el nombre de la or
 Una vez creada la organización, se creará el canal **general** y se mostrará en pantalla.  
 ![Pantalla chat general](https://user-images.githubusercontent.com/20827737/60742511-08752c00-9f44-11e9-86e7-a0b710a7a776.png)
 
-En caso de que el usuario ya pertenezca o ya haya creado una organización, una vez que inicie sesión, en la pantalla le aparecerá el canal **general** de la organización. Para ingresar al menú de **Organizaciones**, el usuario debe pulsar el botón ![boton organizaciones](https://user-images.githubusercontent.com/20827737/60742512-08752c00-9f44-11e9-8fb3-d82291494dfc.png) y le aparecerá la pantalla de **Organizaciones**, con la diferencia de que además le saldrá la opción de invitar a otros usuarios a las organizaciones existentes. Para crear una nueva organización debe pulsar el botón **CREAR UNA ORGANIZACIÓN** y seguir los mismos pasos mencionados anteriormente.  
+En caso de que el usuario ya pertenezca o ya haya creado una organización, una vez que inicie sesión, en la pantalla le aparecerá el canal **general** de la organización. Para ingresar al menú de **Organizaciones**, el usuario debe pulsar el botón ![boton organizaciones](https://user-images.githubusercontent.com/20827737/60742512-08752c00-9f44-11e9-8fb3-d82291494dfc.png) ubicado en la parte superior derecha y le aparecerá la pantalla de **Organizaciones**, con la diferencia de que además le saldrá la opción de invitar a otros usuarios a las organizaciones existentes. Para crear una nueva organización debe pulsar el botón **CREAR UNA ORGANIZACIÓN** y seguir los mismos pasos mencionados anteriormente.  
 ![Pantalla organizaciones](https://user-images.githubusercontent.com/20827737/60742508-07dc9580-9f44-11e9-8f24-806a9fe5e72f.png)
 
 ### Cambiar organización
