@@ -47,10 +47,21 @@ Para iniciar el servidor localmente usar: `bash start.sh`
 
 Para correr los test usar: `bash test.sh`
 
-Alternativamente se puede usar la imagen Docker usando: 
+Alternativamente se puede usar la imagen Docker
 
 #### Aplicación Android
 
 Instalar en un dispositivo Android la [APK](https://github.com/Kajachuan/taller2/blob/feature/android_client/AndroidClient/app-debug.apk), para mas informacion consultar el [Manual de usuario](https://github.com/Kajachuan/taller2/wiki/Manual-de-Usuario)
 
-## Herramientas utilizadas
+## Herramientas y tecnologias utilizadas
+
+#### Application Server
+* Python 3
+* Gunicorn como servidor HTTP y flask como framework
+* MongoDB como base de datos y mongoengine como libreria para trabajar con mongoDB desde Python
+
+#### Aplicacion Android
+* Java
+
+#### Bot-tito
+* NodeJS
