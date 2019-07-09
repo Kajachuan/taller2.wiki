@@ -59,6 +59,7 @@ Instalar en un dispositivo Android la [APK](https://github.com/Kajachuan/taller2
 * Python 3
 * Gunicorn como servidor HTTP y flask como framework
 * MongoDB como base de datos y mongoengine como libreria para trabajar con mongoDB desde Python
+* [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging?hl=es-419) como servicio para enviar mensajes y notificaciones desde la API a la aplicacion Android
 
 #### Aplicacion Android
 * Java
